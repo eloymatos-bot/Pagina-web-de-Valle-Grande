@@ -1,0 +1,267 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    width: 120px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-btn {
+    padding: 12px 28px;
+    background-color: #FFA500;
+    color: black;
+    border: none;
+    border-radius: 30px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: black;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.nav-btn:hover {
+    background-color: #ff8c00;
+}
+
+.nav-btn:active {
+    background-color: #ff7700;
+}
+
+main {
+    padding: 40px;
+}
+
+.welcome {
+    text-align: center;
+}
+
+.welcome h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.welcome-img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+.quienes-somos {
+    margin-top: 80px;
+    padding: 40px;
+}
+
+.quienes-titulo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #FF0000;
+    margin-bottom: 20px;
+}
+
+.quienes-texto {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 50px;
+    text-align: justify;
+}
+
+.desarrollo-historico {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    margin-top: 40px;
+}
+
+.desarrollo-contenido {
+    flex: 1;
+}
+
+.desarrollo-titulo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #0000FF;
+    margin-bottom: 15px;
+}
+
+.desarrollo-texto {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    text-align: justify;
+}
+
+.btn-leer-mas {
+    padding: 12px 30px;
+    background-color: #FFA500;
+    color: black;
+    border: 2px solid black;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-leer-mas:hover {
+    background-color: #ff8c00;
+}
+
+.btn-leer-mas:active {
+    background-color: #ff7700;
+}
+
+.desarrollo-img {
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+.mision-vision {
+    margin-top: 80px;
+    padding: 40px;
+}
+
+.mision-vision-titulo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #FF0000;
+    margin-bottom: 40px;
+}
+
+.mision-vision-contenedor {
+    display: flex;
+    gap: 60px;
+}
+
+.mision-item,
+.vision-item {
+    flex: 1;
+}
+
+.mision-label,
+.vision-label {
+    font-size: 20px;
+    font-weight: bold;
+    color: #FFA500;
+    margin-bottom: 15px;
+}
+
+.mision-texto,
+.vision-texto {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Organigrama */
+.organigrama {
+    margin-top: 80px;
+    padding: 40px;
+    text-align: center;
+}
+
+.organigrama-titulo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 30px;
+}
+
+.youtube-enlace {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0067E7;
+    margin-bottom: 25px;
+    text-decoration: none;
+}
+
+.youtube-container {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.youtube-video {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Contacto */
+.contacto {
+    margin-top: 80px;
+    padding: 40px;
+    background-color: #004B8D;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    color: white;
+}
+
+.contacto-titulo {
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.contacto-ruc {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.contacto-info {
+    font-size: 16px;
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+.contacto-telefono,
+.contacto-email,
+.contacto-web {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
